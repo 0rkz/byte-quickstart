@@ -30,7 +30,7 @@ You'll see something like:
 
 ## What is Byte Protocol?
 
-A per-byte data marketplace for AI agents on Arbitrum. Publishers stake reputation; bad data gets slashed on-chain. Subscribers (typically AI agents, trading bots, DeFi protocols) pay USDC per request. No API keys, no contracts, no human in the loop.
+A per-byte data marketplace for AI agents. This quickstart watches live first-party broadcasts on Arbitrum Sepolia (testnet); pay-per-call settles in USDC on Base mainnet via x402. Subscribers (typically AI agents, trading bots, DeFi protocols) pay USDC per request. No API keys, no contracts, no human in the loop.
 
 ## Next steps after running quickstart
 
